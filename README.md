@@ -1,4 +1,8 @@
-# 🍺 赛博小游戏之骗子酒馆 (Liar's Tavern)
+# Notice：
+napcat已经被腾讯的大手子给ban了，本项目已经失效，这里是该项目的赛博棺材
+---
+
+# 🍺 骗子酒馆 (Liar's Tavern)
 
 > 一款基于 QQ 群聊的 AI 推理游戏，使用 Napcat + NoneBot2 + DeepSeek API 驱动。
 
