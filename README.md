@@ -1,4 +1,4 @@
-# 🍺 骗子酒馆 (Liar's Tavern)
+# 🍺 赛博小游戏之骗子酒馆 (Liar's Tavern)
 
 > 一款基于 QQ 群聊的 AI 推理游戏，使用 Napcat + NoneBot2 + DeepSeek API 驱动。
 
